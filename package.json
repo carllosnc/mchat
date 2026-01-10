@@ -4,9 +4,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev --port 3000",
-    "build": "vite build",
+    "build": "bun x convex codegen && vite build",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "convex:dev": "bun x convex dev",
+    "convex:deploy": "bun x convex deploy"
   },
   "dependencies": {
     "@radix-ui/react-dropdown-menu": "^2.1.16",

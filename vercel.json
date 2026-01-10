@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "buildCommand": "bun run build",
+  "outputDirectory": ".output",
+  "framework": null,
+  "cleanUrls": true
+}

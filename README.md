@@ -44,5 +44,20 @@ This project has specific rules for AI agents. Please refer to [.agent-rules/REA
 - **Rule 1**: Always use `bun` instead of `npm`.
 - **Rule 2**: Use Tailwind CSS for all styles.
 
+## Deployment
+
+### Vercel
+
+To deploy this application to Vercel:
+
+1.  Connect your repository to [Vercel](https://vercel.com).
+2.  Enable the **Convex Integration** (recommended) or manually set the following environment variables:
+    *   `VITE_CONVEX_URL`: Your production Convex URL.
+3.  Vercel will automatically detect the build settings, but ensure:
+    *   **Build Command**: `bun run build`
+    *   **Output Directory**: `.output`
+
+The build script automatically runs `convex codegen` to ensure the frontend has access to the latest backend types during the build process.
+
 ## License
 MIT
