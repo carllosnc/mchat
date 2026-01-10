@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "buildCommand": "bun run build",
+  "buildCommand": "bun x convex deploy --cmd 'bun run build'",
   "outputDirectory": ".output",
   "framework": null,
   "cleanUrls": true
